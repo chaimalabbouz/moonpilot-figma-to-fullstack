@@ -25,7 +25,7 @@ FIXER_MODEL = "devstral-latest"
 #   - en Docker : /workspace/generated (injecté par docker-compose)
 GENERATED_PROJECT_PATH = os.getenv(
     "GENERATED_PROJECT_PATH",
-    "C:/Users/binitns/Desktop/generated_project",
+    "C:/Users/LENOVO/Desktop/generated_project",
 )
 
 # Dossier des fichiers de debug (debug_plan.json, etc.)

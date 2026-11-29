@@ -22,7 +22,7 @@ BINDING_MODEL = "devstral-latest"
 
 ####path
 PROMPTS_PATH = "prompts" 
-GENERATED_PROJECT_PATH = "C:/Users/binitns/Desktop/generated_project" 
+GENERATED_PROJECT_PATH = "C:/Users/LENOVO/Desktop/generated_project"
 
 
 

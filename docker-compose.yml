@@ -46,7 +46,7 @@ services:
       MYSQL_HOST: mysql
       MYSQL_PORT: 3306 
     volumes:
-      - C:/Users/binitns/Desktop/generated_project:/workspace/generated
+      - C:/Users/LENOVO/Desktop/generated-project:/workspace/generated
       - ./data:/workspace/data
     depends_on:
       - redis
@@ -62,7 +62,7 @@ services:
       MYSQL_HOST: mysql
       MYSQL_PORT: 3306 
     volumes:
-      - C:/Users/binitns/Desktop/generated_project:/workspace/generated
+      - C:/Users/LENOVO/Desktop/generated-project:/workspace/generated
       - ./data:/workspace/data
     depends_on:
       - redis
@@ -78,7 +78,7 @@ services:
       MYSQL_HOST: mysql
       MYSQL_PORT: 3306 
     volumes:
-      - C:/Users/binitns/Desktop/generated_project:/workspace/generated
+      - C:/Users/LENOVO/Desktop/generated-project:/workspace/generated
       - ./data:/workspace/data
     depends_on:
       - redis
@@ -95,7 +95,7 @@ services:
       MYSQL_HOST: mysql
       MYSQL_PORT: 3306 
     volumes:
-      - C:/Users/binitns/Desktop/generated_project:/workspace/generated
+      - C:/Users/LENOVO/Desktop/generated-project:/workspace/generated
       - ./data:/workspace/data
     depends_on:
       - redis

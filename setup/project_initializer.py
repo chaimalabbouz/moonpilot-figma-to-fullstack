@@ -7,7 +7,7 @@ from orchestrator.state import GraphState
 # =========================
 # PATHS
 # =========================
-GENERATED_PROJECT_PATH = "C:/Users/binitns/Desktop/generated_project"
+GENERATED_PROJECT_PATH = "C:/Users/LENOVO/Desktop/generated_project"
 FRONTEND_PATH = os.path.join(GENERATED_PROJECT_PATH, "frontend")
 INPUTS_FRONTEND_PATH = "inputs/code_front"
 

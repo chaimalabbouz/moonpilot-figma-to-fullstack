@@ -233,3 +233,18 @@ Outils utilisés : execSync (node:child_process) pour lancer tsc, readFileSync/w
 2)laisser le front et back travaille enselbble comme bonne version :saya en principoe nchalla 
 3)modifer le venv en docker container semi sandbox:sayaaa
 4)modifer le planer pour intreagir avec l exterieur 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+cmd:chrome.exe --profile-directory="Profile 9"
