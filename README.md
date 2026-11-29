@@ -29,7 +29,7 @@ MoonPilot is a VS Code extension that generates a complete web application, back
 MoonPilot is built as a set of microservices that combines the Orchestrator-Worker pattern with asynchronous messaging (Celery and Redis), which suits LLM-based generation where each step can take a long time. The VS Code extension sends the request to an orchestrator, which dispatches the work to four microservices: Planner, Backend, Design and Frontend.
 
 <!-- Place the global architecture diagram here. The path below assumes the image is saved as docs/images/architecture.png -->
-![Global architecture of MoonPilot](docs/images/architecture.png)
+<img src="docs/images/architecture.png" alt="Global architecture of MoonPilot" width="400">
 
 ### 3.1 Orchestrator
 
@@ -44,7 +44,7 @@ The Planner turns the textual description into a structured backend plan using t
 The Backend microservice generates the server code entity by entity, with three agents working in a loop orchestrated by LangGraph. The Backend Agent (Codestral) generates the model, schema, service and route files. The Tester Agent (Devstral) writes and runs pytest tests that cover the CRUD operations. When a test fails, the Fixer Agent (Devstral) reads the errors and modifies only the necessary files, using a catalogue of skills that describes known error types and their fixes. The number of attempts per entity is limited to avoid infinite loops, and the generated project runs in an isolated container.
 
 <!-- Place the agents diagram here. The path below assumes the image is saved as docs/images/backend-agents.png -->
-![Backend agents: Backend Agent, Tester Agent and Fixer Agent](docs/images/backend-agents.png)
+<img src="docs/images/backend-agents.png" alt="Backend agents" width="300">
 
 ### 3.4 Design microservice
 
